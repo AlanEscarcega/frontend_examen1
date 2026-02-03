@@ -1,0 +1,59 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+
+    section {
+        background-color: #d4f2ff;
+        padding: 20px;  
+        border-radius: 20px;
+    }
+
+    #btnPresionar {
+        background-color: #1b87df;
+        color: rgb(255, 255, 255);
+        padding: 10px 20px;
+        border: none;
+        border-radius: 40px;
+        margin-bottom: 40px; 
+        box-shadow:2px 5px 5px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+    }
+
+    #btnPresionar:hover {
+        cursor: pointer;
+        background-color: #69c6ff;
+    }
+
+    li {
+        color: #0081fa;
+        font-size: 18px;
+        margin: 5px 0;
+    }
+
+    img {
+        display: block;
+        margin: 0 auto;
+        width: 330px;
+        border-radius: 15px;
+    }
+
+
+    @media((min-width:300px) and (max-width:900px)){
+
+    img{
+        width: 250px;
+    }
+
+    section{
+        background-color: rgb(198, 212, 255);
+        font-family: arial;
+    }
+
+    header{
+        background-color: rgb(83, 74, 180);
+        display: flex;
+        justify-content: center;
+        border-radius: 20px;
+    }
+
+    }
+}
